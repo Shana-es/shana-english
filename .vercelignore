@@ -1,0 +1,8 @@
+# Keep local-only artifacts out of Vercel production uploads.
+bus/
+_ingest/
+.venv-ingest/
+.DS_Store
+**/.DS_Store
+cookies.txt
+*.cookies.txt
